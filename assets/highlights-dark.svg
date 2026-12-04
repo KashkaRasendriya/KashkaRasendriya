@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="148" viewBox="0 0 820 148" fill="none">
+  <defs>
+    <linearGradient id="c-dark" x1="0" y1="0" x2="0" y2="146" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d1d20"/>
+      <stop offset="100%" stop-color="#161619"/>
+    </linearGradient>
+    <filter id="g-amber" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#fbbf24" flood-opacity="0.45"/>
+    </filter>
+    <filter id="g-blue" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#60a5fa" flood-opacity="0.45"/>
+    </filter>
+    <filter id="g-violet" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#a78bfa" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Card 1: Robotics & Competitions -->
+  <g transform="translate(1, 1)">
+    <rect width="262" height="146" rx="12" fill="url(#c-dark)" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+    <path d="M12 1 H250" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+    <!-- Amber Trophy Icon -->
+    <g transform="translate(20, 20)" filter="url(#g-amber)">
+      <path d="M5 2H15V7C15 9.76 12.76 12 10 12C7.24 12 5 9.76 5 7V2Z" stroke="#fbbf24" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M5 4H2.5C2.5 6.5 3.5 8 5 8M15 4H17.5C17.5 6.5 16.5 8 15 8M10 12V16M7 16H13" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+    <text x="20" y="64" fill="#ededef" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" font-weight="600" letter-spacing="-0.2">Robotics &amp; Competitions</text>
+    <text x="20" y="88" fill="#a1a1aa" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="400">1st Place Sumo 1kg (RYSC Malaysia)</text>
+    <text x="20" y="107" fill="#a1a1aa" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="400">4th Creative Senior (WRO '24)</text>
+    <text x="20" y="126" fill="#85858d" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="400">3rd Sumo 1kg (NFRC '25)</text>
+  </g>
+
+  <!-- Card 2: Teaching & Mentoring -->
+  <g transform="translate(279, 1)">
+    <rect width="262" height="146" rx="12" fill="url(#c-dark)" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+    <path d="M12 1 H250" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+    <!-- Blue Users/Spark Icon -->
+    <g transform="translate(20, 20)" filter="url(#g-blue)">
+      <circle cx="8" cy="6" r="3" stroke="#60a5fa" stroke-width="1.6"/>
+      <path d="M2.5 15.5C2.5 12.8 4.9 11 8 11C11.1 11 13.5 12.8 13.5 15.5" stroke="#60a5fa" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M15 4.5C16.2 5 17 6.1 17 7.4M16.5 11.2C18 11.7 19 13 19 14.8" stroke="#60a5fa" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+    <text x="20" y="64" fill="#ededef" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" font-weight="600" letter-spacing="-0.2">Mentoring &amp; Sharing</text>
+    <text x="20" y="88" fill="#a1a1aa" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="400">IDN Mengajar across 5 schools</text>
+    <text x="20" y="107" fill="#a1a1aa" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="400">Cairo, Depok, Bekasi &amp; Bogor</text>
+    <text x="20" y="126" fill="#85858d" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="400">Figma Design &amp; Scratch Game Dev</text>
+  </g>
+
+  <!-- Card 3: Building Ideas -->
+  <g transform="translate(557, 1)">
+    <rect width="262" height="146" rx="12" fill="url(#c-dark)" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+    <path d="M12 1 H250" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+    <!-- Violet Layers/Cube Icon -->
+    <g transform="translate(20, 20)" filter="url(#g-violet)">
+      <path d="M10 2L18 6.5L10 11L2 6.5L10 2Z" stroke="#a78bfa" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M2 10.5L10 15L18 10.5M2 14L10 18.5L18 14" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="20" y="64" fill="#ededef" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" font-weight="600" letter-spacing="-0.2">Ideas Into Reality</text>
+    <text x="20" y="88" fill="#a1a1aa" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="400">ReadBIO &amp; GRNGN digital products</text>
+    <text x="20" y="107" fill="#a1a1aa" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="400">Free "Belajar IoT dari Nol" guide</text>
+    <text x="20" y="126" fill="#85858d" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="400">AI experiments &amp; creative tools</text>
+  </g>
+</svg>
