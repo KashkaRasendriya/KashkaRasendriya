@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="196" viewBox="0 0 820 196" fill="none">
+  <defs>
+    <linearGradient id="card-bg-light" x1="0" y1="0" x2="0" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f6f9"/>
+    </linearGradient>
+    <linearGradient id="badge-bg-light" x1="0" y1="0" x2="0" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ededf2"/>
+    </linearGradient>
+    <filter id="glow-rose-light" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.8" flood-color="#e11d48" flood-opacity="0.28"/>
+    </filter>
+    <filter id="glow-emerald-light" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.8" flood-color="#059669" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="818" height="194" rx="14" fill="url(#card-bg-light)" stroke="#0f0f16" stroke-opacity="0.11" stroke-width="1"/>
+  <!-- Top Specular Rim Highlight -->
+  <path d="M15 2 H805" stroke="#ffffff" stroke-opacity="1" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- Top Metadata Row -->
+  <g transform="translate(28, 26)">
+    <!-- Location Pill -->
+    <rect x="0" y="0" width="236" height="26" rx="13" fill="url(#badge-bg-light)" stroke="#0f0f16" stroke-opacity="0.12" stroke-width="1"/>
+    <!-- Pin Icon (Rose Jewel) -->
+    <g transform="translate(12, 6)" filter="url(#glow-rose-light)">
+      <path d="M7 1.5C4.79 1.5 3 3.29 3 5.5C3 8.5 7 12.5 7 12.5C7 12.5 11 8.5 11 5.5C11 3.29 9.21 1.5 7 1.5ZM7 7C6.17 7 5.5 6.33 5.5 5.5C5.5 4.67 6.17 4 7 4C7.83 4 8.5 4.67 8.5 5.5C8.5 6.33 7.83 7 7 7Z" fill="#e11d48"/>
+    </g>
+    <text x="30" y="17" fill="#55555e" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="500">Tangerang Selatan, Indonesia</text>
+
+    <!-- Status Pill -->
+    <g transform="translate(588, 0)">
+      <rect x="0" y="0" width="176" height="26" rx="13" fill="url(#badge-bg-light)" stroke="#0f0f16" stroke-opacity="0.12" stroke-width="1"/>
+      <circle cx="14" cy="13" r="3.5" fill="#059669" filter="url(#glow-emerald-light)"/>
+      <text x="25" y="17" fill="#2b2b31" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="500">Al-Wildan 3 BSD City</text>
+    </g>
+  </g>
+
+  <!-- Main Display Name -->
+  <text x="28" y="96" fill="#17171a" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="28" font-weight="600" letter-spacing="-0.7">Muhammad Kashka Rasendriya</text>
+
+  <!-- Subtitle -->
+  <text x="28" y="124" fill="#3d3d45" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="14.5" font-weight="400">Student &amp; Tech Enthusiast — Turning ideas into reality.</text>
+
+  <!-- Bottom Tactile Pills -->
+  <g transform="translate(28, 148)">
+    <rect x="0" y="0" width="116" height="26" rx="7" fill="url(#badge-bg-light)" stroke="#0f0f16" stroke-opacity="0.12" stroke-width="1"/>
+    <text x="14" y="17" fill="#2b2b31" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="500">Ideas &#8594; Reality</text>
+
+    <rect x="126" y="0" width="120" height="26" rx="7" fill="url(#badge-bg-light)" stroke="#0f0f16" stroke-opacity="0.12" stroke-width="1"/>
+    <text x="140" y="17" fill="#2b2b31" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="500">AI &amp; Digital Craft</text>
+
+    <rect x="256" y="0" width="110" height="26" rx="7" fill="url(#badge-bg-light)" stroke="#0f0f16" stroke-opacity="0.12" stroke-width="1"/>
+    <text x="270" y="17" fill="#2b2b31" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="500">Robotics &amp; IoT</text>
+
+    <rect x="376" y="0" width="90" height="26" rx="7" fill="url(#badge-bg-light)" stroke="#0f0f16" stroke-opacity="0.12" stroke-width="1"/>
+    <text x="390" y="17" fill="#2b2b31" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="500">Mentoring</text>
+  </g>
+</svg>
